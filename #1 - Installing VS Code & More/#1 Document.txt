@@ -50,4 +50,8 @@ JS -> It makes the mechanism work like, we can type on the search bar and intera
 
 THE END
 
+If you want to download this document or releases check it out in releases
+
+
+
  
