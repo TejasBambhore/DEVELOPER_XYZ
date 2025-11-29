@@ -1,0 +1,53 @@
+This is written on 20/11/2025
+
+Chapter #1
+
+Installing VS Code and More
+
+Installing VS Code
+
+1. Go to web browser.
+2. Search for "download vs code"
+3. Download the VS Code and setup and install it.
+
+Note: You can use notepad also, using VS Code makes the web development easier.
+
+Quick Tip - Go to file option in (in top left corner in VS Code) and click on autosave option to automatically save your files.
+
+Quick Tip - Go to setting (in bottom left corner in VS Code ) and search for mouse and check the option "Editor Mouse Wheel Zoom". This option enables you to adjust the font size by holding left ctrl and mouse wheel.
+
+Type "!" and you'll see a option 'emmet abbrevation' click enter, the basic HTML code is automatically written. This is the use of VS Code and this cannot be done using Notepad.
+
+There are three min things that are essential to open HTML file.
+
+Server - Server is a program that already exists in browser.
+Client - Client is a person who operates the browser.
+Web Browser - Web Browser's work is to bring the information that client asked from the server and it will deliver it to the client.
+
+To see how the web pages are designed go to any web page of your choice and right-click, you will find the option "Inspect" click on it and you'll find the HTML codes.
+
+About Backend
+
+-The backend is the server side of the website.
+-It stores and arranges data and also makes sue everything on the client side works fine.
+-It is a part of website that you can't see and interact with.
+-It is a portion of software that does not come in direct contact with the users.
+
+About Frontend
+
+-It is made up of three main languages
+       *HTML -> Hypertext Markup Language.
+       *CSS -> Cascading Style Sheets.
+       *JS -> Java Script.
+-Frontend is what we can see in the browser screen.
+-If one of the following languages are missing in the webpage the style and the functions will not work.
+
+About Languages
+
+HTML -> It forms the skeleton of the webpage lit text.
+CSS -> It is used the design the file made by HTML like font color and background.
+JS -> It makes the mechanism work like, we can type on the search bar and interact with the server, this is possible because of JS. It makes the structure of internal logic in the webpage.
+
+THE END
+
+ 
